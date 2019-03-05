@@ -1,4 +1,4 @@
-package config.domain;
+package config.entity;
 
 
 import org.springframework.data.annotation.Id;

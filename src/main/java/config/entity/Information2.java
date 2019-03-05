@@ -1,4 +1,4 @@
-package config.domain;
+package config.entity;
 
 import javax.validation.Valid;
 import javax.validation.constraints.NotNull;
